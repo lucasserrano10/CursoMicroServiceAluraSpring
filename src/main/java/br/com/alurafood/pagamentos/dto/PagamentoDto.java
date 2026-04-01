@@ -4,7 +4,7 @@ import br.com.alurafood.pagamentos.model.Status;
 
 import java.math.BigDecimal;
 
-public record pagamentoDto (
+public record PagamentoDto(
         Long id,
         BigDecimal valor,
         String nome,
@@ -15,4 +15,9 @@ public record pagamentoDto (
         Long formaDePagamentoId,
         Long pedidoId
 ){
+
+    @Override
+    public Long id() {
+        return id;
+    }
 }
